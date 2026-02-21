@@ -1,0 +1,66 @@
+# Blockchain & Smart Contract Development
+# Hardhat artifacts and cache
+/artifacts
+/cache
+/typechain-types
+
+# Private keys and sensitive data
+.env
+.env.*.local
+.venv
+venv
+private-keys.txt
+mnemonics.txt
+hardhat.config.js.backup
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs
+*.log
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# Temporary folders
+tmp/
+temp/
+
+# IPFS & Pinata
+pinata-keys.json
+ipfs-uploads/
+
+# Deployment scripts output
+deployments/
+
+# Gas reporter
+gas-report.txt
+
+# Test files
+test-results/
+
+# Build outputs
+dist/
+build/
